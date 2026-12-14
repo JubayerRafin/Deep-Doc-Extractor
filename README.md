@@ -1,5 +1,9 @@
 # Deep Doc Extractor
 
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue)
+![Runs offline](https://img.shields.io/badge/runs-fully%20offline-informational)
+![MIT license](https://img.shields.io/badge/license-MIT-green)
+
 **Automated conversion of unstructured HP technical manuals into LLM-ready training datasets and a fully offline RAG chatbot.**
 
 Team DocuForge · Woosong University Capstone 2026 · Industry Partner: HP Printing Korea
@@ -29,6 +33,9 @@ PDF manual
 ```
 
 ---
+
+<!-- Demo: add a screenshot or short GIF of the Stage 4 chatbot answering a question with citations:
+![RAG chatbot demo](docs/demo.gif) -->
 
 ## Key Results
 
@@ -225,6 +232,11 @@ This produces faithfulness (NLI + token-overlap), question-quality, and diversit
 - Resume-on-crash and watched-folder / scheduled triggering
 
 ---
+
+## Related work
+
+- [TransformX](https://github.com/JubayerRafin/Document-Transformation): the follow-up product, which uses this extractor to translate documents and redact personal data while keeping their layout.
+- [research_paper](https://github.com/JubayerRafin/research_paper): experiment code behind the evaluation (baselines, scorers and paired-bootstrap significance tests).
 
 ## Team
 
